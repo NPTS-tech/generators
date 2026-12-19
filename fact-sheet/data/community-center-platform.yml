@@ -1,0 +1,44 @@
+# NPTS fact sheet: Community Center Platform.
+#
+# Run from the repository root:
+#   pnpm --filter @npts/fact-sheet run build -- data/community-center-platform.yml
+
+sheet:
+  title: "Community Center Platform"
+  summary:
+    - "A shared events and services platform for community centers, nonprofits, and service providers."
+    - "Planned for public release by the end of 2027."
+    - "Organizations publish events and service availability. Community members find them, register, and subscribe to updates."
+    - "Each organization has its own branding, administrators, and data on one shared platform."
+    - "Planned price: {{platform_price}} per organization per year, with hosting, maintenance, and support included."
+    - "Built from the requirements of the Esperanza Community Center calendar application, and open source."
+  sections:
+    - heading: "What it does"
+      blocks:
+        - table:
+            columns: ["User", "Need", "Platform capability"]
+            widths: [20, 40, 40]
+            rows:
+              - ["Nonprofit administrator", "Publish an event, set public or nonprofit-only visibility, attach a flier, notify peer organizations", "Event records, visibility settings, media attachments, automated notifications"]
+              - ["Service provider", "Coordinate a service slot, capacity, or recurring availability", "Provider records, scheduling, cross-organization view"]
+              - ["Community member", "Find local services, register, receive a weekly digest", "Calendar and list views, filters, registration, email digest, bilingual interface"]
+              - ["Funder", "See reach and engagement without personal data", "Aggregate registration and attendance reporting by organization"]
+    - heading: "Built as a platform"
+      blocks:
+        - p: "The Esperanza Community Center calendar application was built by students in the UT Arlington Institute for Urban Studies for one organization. NPTS personnel overhauled the deployed application. This product meets the same requirements as a platform many organizations share."
+        - bullets:
+            - "**One application:** every organization runs on the same deployment, so a new feature reaches all of them."
+            - "**Separate data:** each organization owns its events, registrations, attendance, and contact data, and can export it."
+            - "**Open source:** organizations can inspect and fork the code. NPTS is the supported operator."
+            - "**Operated centrally:** NPTS handles hosting, security patching, backups, monitoring, and support."
+    - heading: "Planned cost"
+      blocks:
+        - table:
+            columns: ["Offering", "Planned annual price"]
+            widths: [70, 30]
+            rows:
+              - ["Platform subscription", "{{platform_price}} per organization"]
+              - ["Understanding Your Data: two data and reporting workshops a year", "{{workshop_price}} per organization"]
+    - heading: "Early deployment"
+      blocks:
+        - p: "Organizations interested in an early deployment can write to [info@npts.tech](mailto:info@npts.tech)."

@@ -1,0 +1,46 @@
+# NPTS fact sheet: SaaS Platform Products.
+#
+# Run from the repository root:
+#   pnpm --filter @npts/fact-sheet run build -- data/saas-platform-products.yml
+
+sheet:
+  title: "SaaS Platform Products"
+  summary:
+    - "NPTS builds software products for nonprofits and operates them as a nonprofit."
+    - "Prices are set to minimize what an organization pays."
+    - "Each product is built once and shared by many organizations, so the cost per organization falls as more join."
+    - "The code is open source."
+  sections:
+    - heading: "Goal"
+      blocks:
+        - p: "Most software sold to nonprofits is a commercial product with a nonprofit discount. The discounted price still carries the vendor's margin. NPTS products are nonprofit from the ground up: a nonprofit builds them, a nonprofit runs them, and the price is the lowest that keeps the product operating."
+    - heading: "When a shared platform fits"
+      blocks:
+        - p: "A shared platform fits a need that overlaps across many nonprofits, such as event calendars, donor records, and client records. A need specific to one organization is met by a custom build."
+    - heading: "How the price stays low"
+      blocks:
+        - table:
+            columns: ["Factor", "Effect"]
+            widths: [30, 70]
+            rows:
+              - ["No margin", "The subscription recovers hosting and maintenance only"]
+              - ["Shared cost", "One deployed product serves many organizations, and they divide its fixed cost"]
+              - ["Funded development", "Grants and donors pay for building the product, so subscribers do not"]
+              - ["Student engineering", "Paid student engineers and university project teams build features under mentor review"]
+              - ["Open source", "An organization can inspect, fork, or leave with the code"]
+    - heading: "What an organization gets"
+      blocks:
+        - bullets:
+            - "Its own branding, domain, administrators, and data boundary on the shared product."
+            - "Hosting, maintenance, security patching, backups, monitoring, and support inside the subscription."
+            - "Every feature built for another organization on the same product."
+            - "Ownership of its data, with export."
+    - heading: "Planned products"
+      blocks:
+        - bullets:
+            - "**Community Center Platform:** a shared events and services platform for community centers, nonprofits, and service providers. Planned for public release by the end of 2027 at {{platform_price}} per organization per year, with hosting, maintenance, and support included."
+            - "**Donor Management System:** a donor database and fundraising product for nonprofits. In planning; no release date set."
+            - "**Electronic health records:** a health records system for nonprofits. In planning; no release date set."
+    - heading: "Talk to us"
+      blocks:
+        - p: "Organizations interested in a planned product can write to [info@npts.tech](mailto:info@npts.tech)."

@@ -1,0 +1,157 @@
+:root {
+  --ink: rgb(23, 51, 64);
+  --accent: rgb(26, 108, 97);
+  --rule: rgb(189, 217, 213);
+  --stripe: rgb(237, 245, 244);
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+@page {
+  size: letter;
+  margin: 0;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "IBM Plex Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+.page {
+  position: relative;
+  width: 8.5in;
+  height: 11in;
+  padding: 58pt 60pt 72pt;
+  overflow: hidden;
+  break-after: page;
+  page-break-after: always;
+  background: var(--paper);
+  color: var(--ink);
+}
+.page:last-child {
+  break-after: auto;
+  page-break-after: auto;
+}
+
+.doc-header {
+  font-size: 8pt;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--accent);
+  margin: 0 0 20pt;
+}
+
+.doc-body {
+  min-height: 0;
+}
+
+.page-foot {
+  position: absolute;
+  left: 60pt;
+  right: 60pt;
+  bottom: 24pt;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-top: 0.5pt solid var(--rule);
+  padding-top: 6pt;
+  font-size: 7pt;
+  line-height: 1.2;
+  color: var(--accent);
+}
+
+/* ---------- budget request ---------- */
+
+.brief h1 {
+  margin: 0 0 22pt;
+  font-size: 22pt;
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -0.012em;
+}
+
+.brief-section {
+  margin: 0 0 12pt;
+}
+
+.brief-section h2 {
+  margin: 0 0 6pt;
+  font-size: 10.3pt;
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+.brief-section p,
+.brief-section li {
+  font-size: 9pt;
+  line-height: 1.39;
+}
+
+.brief-section p {
+  margin: 0 0 8pt;
+}
+
+.bullets {
+  margin: 0 0 8pt;
+  padding-left: 14pt;
+}
+
+.bullets li {
+  margin: 0 0 5pt;
+  padding-left: 1pt;
+}
+
+.brief-section h2 + p {
+  margin-bottom: 8pt;
+}
+
+.budget {
+  width: 100%;
+  margin: 8pt 0 0;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.budget th,
+.budget td {
+  padding: 5pt 8pt;
+  text-align: left;
+  font-size: 8.5pt;
+  line-height: 1.35;
+}
+
+.budget th {
+  background: var(--accent);
+  color: var(--paper);
+  font-weight: 600;
+}
+
+.budget tbody tr:nth-child(odd) td {
+  background: var(--stripe);
+}
+
+.budget tfoot td {
+  border-top: 0.6pt solid var(--accent);
+  background: var(--paper);
+}
+
+.budget .amount {
+  width: 38%;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.budget-note {
+  margin: 4pt 0 0;
+  font-size: 7.5pt;
+  line-height: 1.39;
+}
+

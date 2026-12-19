@@ -1,0 +1,181 @@
+# NPTS Annual Report data template.
+# Copy to data/<year>.yml, replace every placeholder, then run:
+#   pnpm build data/<year>.yml
+#
+# Set report.draft to false once the figures are final. While true, the PDF
+# carries a "DRAFT — placeholder figures" stamp on the cover and every footer.
+
+report:
+  year: 2025
+  title: "Annual Report 2025"
+  headline: "Infrastructure is a form of charity."
+  subtitle: "We host, maintain, and support the software nonprofits run on — free — and staff it with student engineers who need the experience."
+  draft: true
+  back_eyebrow: "Keep the lights on"
+  back_headline: "A working database is as real a donation as a cheque."
+
+organization:
+  name: NPTS
+  mission: "NPTS is the one-stop shop for powering a nonprofit's mission: free hosting, maintenance, and technical support for the software partner organizations rely on."
+  tax_status: "501(c)(3) nonprofit"
+  address: "Richardson, TX"
+  email: "hello@npts.tech"
+  website: "npts.tech"
+  donate_url: "npts.tech/donate"
+
+letter:
+  heading: "From the board"
+  lede: "Student teams build useful software, graduate, and leave. Six months later the site is down and the domain has lapsed. NPTS exists to own that gap."
+  paragraphs:
+    - "NPTS was founded in Spring 2024 by three friends who met mentoring UTDesign EPICS teams at UT Dallas. We kept watching the same thing happen: a student team would build something genuinely useful for a community organization, present it, get an A — and then nobody owned it."
+    - "Hosting a small web application costs almost nothing in dollars and a great deal in attention. Attention is the one thing a five-person nonprofit does not have. So we became the owner: we adopt the projects, pay the server bills out of donations, and staff the work with students who want more than one semester allows."
+    - "Everything we run for a partner is free, and it stays free. We are entirely volunteer-run; nobody draws a salary from NPTS. Donations buy servers, domains, and student stipends — and nothing else."
+    - "This report covers what we kept online, who we worked with, and where the money went. [Replace this paragraph with the year's actual highlights, decisions, and thanks.]"
+  signer: "[Name]"
+  signer_role: "Executive Director, NPTS"
+
+impact:
+  heading: "The year in numbers."
+  lede: "A snapshot of what the year's donations and volunteer hours kept running. [Replace with final year-end figures.]"
+  stats:
+    - value: "14"
+      label: "applications kept in production for partner organizations"
+      note: "figures as published on npts.tech"
+    - value: "63"
+      label: "students mentored on work with real users"
+    - value: "99.96%"
+      label: "uptime across everything we host"
+      note: "trailing 90 days"
+    - value: "$0"
+      label: "charged to a nonprofit, ever"
+  paragraphs:
+    - "Most of the applications we support were inherited from student teams at the end of a semester. We take over hosting and maintenance at handoff, verify a restore, document the system, and keep it in production for years — not for the length of a course."
+  highlights:
+    - "Adopted student-built applications at handoff instead of letting them lapse after the class ended."
+    - "Kept hosting, domains, backups, and security updates running for partner organizations at no cost to them."
+    - "Mentored students through real production work: deploys, incident response, data handling, and maintenance."
+    - "Told partners plainly what we can and cannot support instead of overcommitting."
+
+programs:
+  heading: "What we actually do."
+  lede: "Three services, one promise: partner organizations pay nothing for any of it."
+  items:
+    - name: "Hosting & maintenance"
+      summary: "We adopt student-built web and mobile applications at handoff and keep them online: servers, domains, TLS, backups, dependency updates, and incident response."
+      meta: "free to partner organizations"
+    - name: "Technical consulting"
+      summary: "Mentorship and practical guidance for student teams building for nonprofits, so a class project ships as something a small organization can actually operate."
+      meta: "UTDesign EPICS at UT Dallas"
+    - name: "Student internships & volunteering"
+      summary: "Students and early-career engineers work on live partner systems with real users. They get production experience and references; partners get continued support."
+      meta: "stipend-supported roles"
+
+applications_heading: "The software we keep alive."
+applications_summary: "14 total · 12 in production · 2 in build  //  selected applications shown below"
+applications_lede: "Most of these started as a student team's semester project. We took over hosting the week the class ended."
+applications:
+  - slug: "./intake-system"
+    title: "Client intake & case notes"
+    status: "production"
+    age: "2y"
+    summary: "Replaced a shared spreadsheet for a caseworker team of nine. Built by an EPICS team, adopted at handoff."
+    partner: "[partner name]"
+  - slug: "./volunteer-portal"
+    title: "Volunteer sign-up portal"
+    status: "production"
+    age: "1y"
+    summary: "Shift scheduling and reminders for a weekly meal service. Confirmations are automatic, which cut no-shows."
+    partner: "[partner name]"
+  - slug: "./inventory"
+    title: "Donation inventory tracker"
+    status: "production"
+    age: "8mo"
+    summary: "Barcode intake and stock levels for a donation warehouse, on hardware the organization already owned."
+    partner: "[partner name]"
+  - slug: "./program-reporting"
+    title: "Grant reporting dashboard"
+    status: "production"
+    age: "6mo"
+    summary: "Turns program data into the numbers funders ask for, so quarterly reports take an hour instead of a week."
+    partner: "[partner name]"
+  - slug: "./site-rebuild"
+    title: "Public site & donation flow"
+    status: "in build"
+    age: "spring"
+    summary: "Migrating off a page builder with an expiring license. Current EPICS team; ships this spring."
+    partner: "[partner name]"
+
+students:
+  heading: "Students do real work or none at all."
+  lede: "Practice projects teach nothing about consequences. Our students maintain systems that people depend on."
+  stats:
+    - value: "63"
+      label: "students mentored on live projects"
+    - value: "1"
+      label: "partner campus: UT Dallas EPICS"
+    - value: "100%"
+      label: "volunteer-run; no salaries paid"
+  highlights:
+    - "Ship to production on live partner projects, not throwaway demos."
+    - "Learn maintenance discipline: backups, restores, monitoring, access control, and documentation."
+    - "Mentor current EPICS students while still early in their own careers."
+    - "Leave with references and a track record of systems that stayed online."
+  story:
+    tag: "Partner story"
+    title: "A semester project became permanent infrastructure."
+    body: "Student engineers built the intake system. We took over hosting the week the class ended — it has been running two years without a maintainer of its own. Annual cost to the partner: $0."
+
+finance:
+  heading: "Every dollar accounted for."
+  lede: "NPTS is volunteer-run. Revenue goes to servers, domains, and student stipends; no one draws a salary and there is no office."
+  currency: USD
+  revenue:
+    - label: "Individual donations"
+      amount: 24800
+    - label: "Institutional grants"
+      amount: 12000
+  expenses:
+    - label: "Hosting & domains"
+      amount: 9600
+    - label: "Student stipends"
+      amount: 18000
+    - label: "Software & tooling"
+      amount: 1200
+    - label: "Insurance & filing fees"
+      amount: 1100
+  net_label: "Change in net assets"
+  notes:
+    - "Draft: these are illustrative figures for layout testing only. Replace with final-year books and Form 990 data before publishing."
+    - "In-kind hosting and volunteer hours, if reported, should be listed separately and not counted as cash revenue."
+    - "Full financial statements and the IRS determination letter are available from NPTS on request."
+
+outlook:
+  heading: "What comes next."
+  lede: "The plan for the following year, in the order we intend to do it."
+  items:
+    - title: "Carry every current partner through the year"
+      summary: "Renewals, backups, and restore drills stay funded first. New work only starts when existing systems are safe."
+    - title: "Take on a handful of new partners"
+      summary: "Capacity for a few new organizations each semester, prioritizing projects handed off from student teams."
+    - title: "Grow the student pipeline"
+      summary: "More stipended roles and structured mentorship so students inherit real maintenance responsibilities."
+    - title: "Publish an annual impact report"
+      summary: "Turn this report into a repeatable public record of uptime, spend, partners, and student outcomes."
+
+supporters:
+  - "Individual monthly donors"
+  - "Institutional funders"
+  - "UTDesign EPICS at UT Dallas"
+  - "Volunteer engineers and mentors"
+supporters_note: "[List supporters and funders only with their permission. Replace this line with the year's acknowledgement note.]"
+
+board:
+  - name: "[Name]"
+    role: "Executive Director"
+  - name: "[Name]"
+    role: "Technical Lead"
+  - name: "[Name]"
+    role: "Board Member"
+  - name: "[Name]"
+    role: "Board Member"
+board_note: "Everyone here is a volunteer. Nobody draws a salary from NPTS."

@@ -1,0 +1,14 @@
+{
+  "name": "@npts/fact-sheet",
+  "version": "1.0.0",
+  "description": "Generate NPTS fact sheet PDFs from structured YAML data.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/generate.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans": "5.3.1",
+    "@npts/pdf-kit": "workspace:*"
+  }
+}

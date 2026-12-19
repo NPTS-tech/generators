@@ -1,0 +1,73 @@
+# NPTS fact sheet: For Funders.
+#
+# Run from the repository root:
+#   pnpm --filter @npts/fact-sheet run build -- data/for-funders.yml
+
+sheet:
+  title: "For Funders"
+  summary:
+    - "One gift, two outcomes: stronger nonprofits and stronger engineers."
+    - "Your support pays student engineers to build and maintain software for nonprofits."
+    - "When a student team's semester ends, we host and maintain what it built, so the nonprofit keeps a working system."
+    - "We also build software for nonprofits directly, with our own paid interns under mentor review."
+    - "Donor support is what makes our services free for the smallest nonprofits."
+    - "Everything we build is open source, so one funded build can be reused without limit."
+  sections:
+    - heading: "The gap we close"
+      blocks:
+        - p: "Small and mid-size nonprofits are priced out of the technology larger organizations take for granted. The harder gap is upstream: many are making technology decisions with no one qualified to advise them. Money goes to the wrong tool. A domain lapses. Knowledge leaves with a departing staff member. For-profit providers have to sustain a margin."
+        - p: "Every dollar Non-Profit Technical Support (NPTS) saves a partner goes to the people that partner serves."
+    - heading: "How it works"
+      blocks:
+        - p: "NPTS builds, hosts, and supports software for nonprofits, and the work is done by engineering students who are paid, mentored, and given real responsibility."
+        - p: "We work in partnership with experiential learning programs at academic institutions, such as UTDesign EPICS at UT Dallas. In those programs student teams build a nonprofit's project for course credit. We mentor the teams, take over the software when the term ends, and hire our interns from the students who did the work."
+        - p: "Nonprofits get software and technical leadership they could not otherwise afford. Students get experience on live systems that organizations depend on, and a public portfolio. One contribution funds both."
+    - heading: "Why we pay students"
+      blocks:
+        - p: "Unpaid internships filter for students who can afford to work for free. That excludes the students for whom this opportunity matters most. Paying a real wage is what makes the program available on ability rather than family means, so we fund as many paid positions as donations allow. Paid interns are W-2 employees with workers' compensation coverage; we are an employer, not a stipend pass-through. We also offer unpaid volunteer positions for students who want to contribute alongside their studies."
+    - heading: "What your support funds"
+      blocks:
+        - bullets:
+            - "**Paid internships** for student engineers."
+            - "**Paid mentors**, who keep partner systems running and interns on track."
+            - "**The roles behind the work:** operations coordination, partner coordination, and infrastructure."
+            - "**Sound operations:** payroll, insurance, hosting, and filings."
+            - "**Fundraising capacity:** grantwriting and donor development."
+    - heading: "Reach: the free tier"
+      blocks:
+        - p: "Partner fees follow a sliding scale set by annual revenue, and they are designed to carry the cost of serving larger organizations. Donor support buys reach. The smallest nonprofits pay nothing for our services, and the next tier up pays well below cost, with donors and our larger partners making up the difference. Those are the organizations with the least capacity to fix their own technology."
+    - heading: "Custom builds and shared platforms"
+      page: 2
+      blocks:
+        - p: "Most of our work is custom. A partner has a process that runs on paper or a spreadsheet, and we build the tool for it: an inventory system, an intake form, a reporting database. A custom build serves one organization, so its cost is not shared. Its return is the partner's capability and capacity. Staff get hours back, records become accurate, a service that depended on one person's time can grow, and the impossible becomes possible. The partner examples under Evidence are custom builds."
+        - p: "Some needs overlap heavily across nonprofits: event calendars, donor records, client records. For those a shared platform makes sense. The software is built once, every organization pays a small annual subscription, and a feature funded for one partner reaches all of them. The cost per organization falls as more join."
+        - p: "We host and maintain both kinds after they ship. A grant usually pays for a build and nothing after it, and that gap is where most nonprofit software fails."
+    - heading: "Why it compounds"
+      page: 2
+      blocks:
+        - p: "Everything NPTS builds is released under the MIT license. Nonprofits face the same problems again and again: pantry inventory, intake forms, volunteer scheduling. A public commons means the next organization starts from working software instead of from nothing."
+    - heading: "Evidence"
+      page: 2
+      blocks:
+        - p: "As of {{reach_as_of}} we host {{reach_apps}} applications for nonprofits and have mentored {{reach_students}} students."
+        - table:
+            columns: ["Partner", "Before", "What was built"]
+            widths: [33, 33, 34]
+            rows:
+              - ["Hope Restored Missions, Plano. Serves people in poverty and homelessness; over {{hrm_people_served}} people since {{hrm_people_since}}", "About {{hrm_garments}} garments in a {{hrm_warehouse_sqft}} square foot warehouse, with roughly {{hrm_donations_in_daily}} donations in and {{hrm_donations_out_daily}} out each day, all counted by hand", "An inventory control system, built by a UTDesign EPICS student team"]
+              - ["Carson's Village. Supports grieving families; {{cv_families}} families in {{cv_families_year}}", "Staff build each family support page by hand, about {{cv_page_minutes}} minutes a page. {{cv_pages_per_year}} pages a year raise {{cv_raised_per_year}}.", "A self-service platform for family support pages, still in development"]
+              - ["Comet Cupboard, an on-campus food pantry", "In-person service only, with inventory tracked by hand", "An inventory system that grew into remote ordering"]
+        - quote:
+            text: "\"Every university should have an EPICS program like UTD's to help local 501c3 orgs!\""
+            by: "Jim Alexander, Hope Restored Missions"
+    - heading: "Our commitment to you"
+      page: 2
+      blocks:
+        - bullets:
+            - "Non-Profit Technical Support (EIN 99-2054093) is a 501(c)(3), and gifts are tax-deductible to the extent allowed by law."
+            - "Every gift is acknowledged in writing."
+            - "Gifts are unrestricted operating support unless designated, and we honor every designation."
+    - heading: "Budget"
+      page: 2
+      blocks:
+        - p: "Our 2027 budget request, with planned costs by line item, is published at [npts.tech/documents/budget-request](https://npts.tech/documents/budget-request/)."

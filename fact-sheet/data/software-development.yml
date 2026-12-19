@@ -1,0 +1,49 @@
+# NPTS fact sheet: Software Development.
+#
+# Run from the repository root:
+#   pnpm --filter @npts/fact-sheet run build -- data/software-development.yml
+
+sheet:
+  title: "Software Development"
+  summary:
+    - "Mentored student engineers build and maintain custom software for nonprofit partners."
+    - "The work is operational software: process tracking, inventory, data entry, and automation."
+    - "A mentor approves each pull request and production merge."
+    - "The engineers are drawn primarily from the experiential learning programs NPTS works with."
+    - "Custom development is donor-funded for partners under {{free_tier_limit}} in annual revenue and {{dev_rate_band_1}} to {{dev_rate_band_5}} an hour above that. Platform products are priced separately."
+    - "The code is open source under the MIT license."
+  sections:
+    - heading: "What the program does"
+      blocks:
+        - p: "NPTS interns build and maintain software for nonprofit partners. On partner work an intern gathers requirements, designs and implements the solution, takes feedback from the partner, and keeps the documentation current. A mentor leads partner meetings at first, and the intern takes the lead over time."
+        - p: "One example: for Comet Cupboard, an on-campus food pantry, students built an inventory system that grew into remote ordering."
+    - heading: "Who the interns are"
+      blocks:
+        - p: "Interns are drawn primarily from the experiential learning programs NPTS works with, such as UTDesign EPICS. Faculty and mentors who have seen a student's work nominate them, and each nominee completes a mentored term before joining. NPTS has both paid positions and unpaid volunteer positions."
+    - heading: "How the work is overseen"
+      blocks:
+        - bullets:
+            - "Each intern has an assigned mentor who is also their manager."
+            - "The mentor meets the intern weekly for 1–2 hours on code quality, architecture, and design."
+            - "The mentor approves every pull request and production merge."
+            - "Mentors also work as developers. They take on the harder problems and oversee the interns."
+    - heading: "What a partner can expect"
+      blocks:
+        - bullets:
+            - "**Continuity:** interns work year-round and renew across terms, and offboarding requires a documented handoff to a named person."
+            - "**Scoped access:** access to partner systems is granted per engagement, at least privilege, and revoked when the engagement ends."
+            - "**No lock-in:** the code is released under the MIT license, so the partner can keep it, fork it, or hand it to another vendor."
+    - heading: "What it costs"
+      blocks:
+        - table:
+            columns: ["Annual revenue", "Development rate"]
+            widths: [55, 45]
+            rows:
+              - ["Under {{free_tier_limit}}", "Donor-funded"]
+              - ["{{free_tier_limit}} to under {{band_2_from}}", "{{dev_rate_band_1}}/hr"]
+              - ["{{band_2_from}} to under {{band_3_from}}", "{{dev_rate_band_2}}/hr"]
+              - ["{{band_3_from}} to under {{band_4_from}}", "{{dev_rate_band_3}}/hr"]
+              - ["{{band_4_from}} to under {{band_5_from}}", "{{dev_rate_band_4}}/hr"]
+              - ["{{band_5_from}} and up", "{{dev_rate_band_5}}/hr"]
+        - p: "These rates apply to custom builds: software built for one partner. Platform products are shared by many organizations and are priced by annual subscription."
+        - p: "Development runs as a fixed project or as a retainer. A fixed project has no minimum term. A retainer starts at ten hours a month with a twelve-month minimum. Hosting is {{hosting_price}} a year per project, or {{hosting_app_store_price}} a year if it ships to a mobile app store. Hosting covers security patching, break-fix maintenance, and support."

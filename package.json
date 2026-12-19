@@ -1,0 +1,22 @@
+{
+  "name": "npts-generators",
+  "version": "1.0.0",
+  "description": "NPTS PDF generators monorepo.",
+  "private": true,
+  "scripts": {
+    "build:site": "node scripts/build-site.mjs",
+    "build:annual-report": "pnpm --filter @npts/annual-report build",
+    "build:budget-request": "pnpm --filter @npts/budget-request build",
+    "build:fact-sheet": "pnpm --filter @npts/fact-sheet build"
+  },
+  "dependencies": {
+    "@npts/pdf-kit": "workspace:*"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.1.2",
+      "onFail": "download"
+    }
+  }
+}

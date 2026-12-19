@@ -1,0 +1,57 @@
+# Every reach figure, price, rate, and case-study figure in a published document lives here.
+# Reference them in any generator's data file as {{key}}; every build substitutes the current value.
+#
+# Values are inserted as written, so include units and formatting ("$120", "November 2026").
+# Bold or other markup belongs around the placeholder, e.g. "**{{reach_apps}} applications**".
+# A misspelled or missing key fails the build instead of printing "{{key}}".
+
+# Reach, as published. Update all three together.
+reach_as_of: "November 2026"
+reach_apps: 19
+reach_students: 63
+
+# Flat prices.
+hosting_price: "$120"            # per hosted project per year
+hosting_price_monthly: "$10"     # hosting_price ÷ 12; update with hosting_price
+hosting_app_store_price: "$150"  # per year, for projects deployed to an app store
+platform_price: "$150"           # shared platform subscription, per organization per year
+workshop_price: "$500"           # Understanding Your Data workshops, per organization per year
+market_dev_rate: "$100 to $200"  # hourly rate custom software usually costs elsewhere
+
+# Revenue bands for hourly rates. Partners under free_tier_limit are donor-funded.
+# Band 1 runs from free_tier_limit to under band_2_from; band 5 is band_5_from and up.
+free_tier_limit: "$250k"
+band_2_from: "$500k"
+band_3_from: "$1M"
+band_4_from: "$2M"
+band_5_from: "$5M"
+
+# Custom development, per hour, by revenue band.
+dev_rate_band_1: "$30"
+dev_rate_band_2: "$45"
+dev_rate_band_3: "$60"
+dev_rate_band_4: "$75"
+dev_rate_band_5: "$105"
+
+# Fractional CTO, per hour, by revenue band.
+cto_rate_band_1: "$50"
+cto_rate_band_2: "$75"
+cto_rate_band_3: "$100"
+cto_rate_band_4: "$125"
+cto_rate_band_5: "$175"
+
+# Case study: Hope Restored Missions (Plano).
+hrm_people_served: "8,100"       # people served since hrm_people_since
+hrm_people_since: "2019"
+hrm_garments: "3,500"            # garments on hand, counted by hand before the inventory system
+hrm_warehouse_sqft: "600"
+hrm_donations_in_daily: "100"
+hrm_donations_out_daily: "85"
+hrm_racks: "20"                  # clothing racks no longer counted by hand each quarter
+
+# Case study: Carson's Village.
+cv_families: "1,807"             # families served in cv_families_year
+cv_families_year: "2025"
+cv_page_minutes: "30"            # staff minutes per hand-built family support page
+cv_pages_per_year: "30 to 40"
+cv_raised_per_year: "$50,000 to $70,000"

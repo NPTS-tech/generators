@@ -1,0 +1,61 @@
+# NPTS budget request data for calendar year 2027.
+#
+# Run:
+#   pnpm build data/2027.yml
+#
+# The budget total is computed from the row amounts. Use {{budget_total}} in
+# prose where the formatted total should appear.
+
+brief:
+  year: 2027
+  header: "NPTS / BUDGET REQUEST / 2027"
+  title: "Non-Profit Technical Support"
+  footer: "NPTS / BUDGET REQUEST"
+  sections:
+    - heading: "The problem"
+      paragraphs:
+        - "NPTS's impact comes from what partners can do with the time and money we save them. Small and mid-size nonprofits often do not know what technology could do for their mission; even when they do, they lack the capacity to build, host, and maintain it. Unreliable systems and manual work then drain staff hours and resources that should serve people. We build, host, and support the tools nonprofits run on and provide technical strategy and leadership they could not otherwise afford, so staff can focus on their mission and more of every dollar reaches the people they serve."
+        - "NPTS works with experiential learning programs such as the University of Texas at Dallas UTDesign EPICS program to give students real-world experience building software and hardware projects. We mentor those teams as they build. A student team may deliver a working system, but the semester ends with no one left to patch it, back it up, or fix it when it breaks. NPTS fills that gap by hosting and maintaining the project after the students finish. For most projects, hosting is **{{hosting_price}} a year**, priced at cost recovery and covering hosting, security patching, backups, monitoring, and standard support. We also maintain documentation and provide ongoing support for hardware projects. Hourly program services are free for organizations under {{free_tier_limit}} in annual revenue when donor-funded capacity is available."
+    - heading: "Our services"
+      bullets:
+        - "**Custom software:** tools for the work nonprofits run on every day, including process tracking, inventory, data entry, and automation."
+        - "**Hosting and maintenance:** hosting, security patching, backups, monitoring, and support for software built for a single partner."
+        - "**Institutional partnerships:** we work with programs such as UTDesign EPICS at UT Dallas, mentoring student teams, taking over hosting and maintenance when the term ends, and hiring interns from the students who built the work."
+        - "**Technical leadership (expanding):** a fractional CTO who provides direction, documentation, and continuity, starting at three hours a quarter."
+        - "**Shared platforms (expanding):** software built once and run for many organizations, starting with the Community Center Platform."
+        - "**IT support (expanding):** day-to-day administration of accounts, domains, and vendors."
+    - heading: "Reach"
+      paragraphs:
+        - "As of {{reach_as_of}}, NPTS hosts **{{reach_apps}} applications** for nonprofit partners and has mentored **{{reach_students}} students**. Every hosted application is maintained after launch, and partner pricing follows annual revenue so the smallest organizations can keep working software."
+    - heading: "Case studies"
+      paragraphs:
+        - "**Hope Restored Missions** in Plano serves people in poverty and homelessness. NPTS hosts and maintains the inventory system built by UTDesign EPICS students. In a partner survey, Jim Alexander reported the end of manual quarterly clothing counts across **{{hrm_racks}} racks**, and said the system's reports directly secured staffing grants."
+        - "**Carson's Village** supports grieving families. Its staff hand-build each family support page in about {{cv_page_minutes}} minutes; {{cv_pages_per_year}} pages a year raise **{{cv_raised_per_year}}**. The organization served **{{cv_families}} families in {{cv_families_year}}**. NPTS is building a self-service platform so families can create their own pages."
+    - heading: "What NPTS plans to deliver and maintain"
+      page: 2
+      bullets:
+        - "Six software interns at 10 hours per week each, supported by two paid mentors at 10 hours per week each."
+        - "Operations coordination, partner coordination, and infrastructure engineering at 10 hours per week per role."
+        - "A total of **110 paid hours per week for 52 weeks**, funding nonprofit technology work. The Operations Director remains unpaid, and no Program Manager hours are included."
+    - heading: "Funding request and budget"
+      page: 2
+      paragraphs:
+        - "NPTS seeks contributions toward its **{{budget_total}}** planned annual budget for 2027. This is the organization-wide funding goal; sponsors may support any portion of it. The budget below reflects NPTS's 2027 staffing plan."
+      budget:
+        total_label: "Total planned 2027 budget"
+        note: "Budget figures are planned costs, not actual spending or secured funding."
+        rows:
+          - label: "Staff wages: coordinators, infrastructure and mentors"
+            amount: 78000
+          - label: "Six software interns: $20/hour × 60 hours/week × 52"
+            amount: 62400
+          - label: "Employer payroll taxes: 7.65% of $140,400, rounded"
+            amount: 10741
+          - label: "Overhead: insurance, payroll/bookkeeping, software and filings"
+            amount: 17000
+          - label: "Fundraising: grantwriting and donor development"
+            amount: 15000
+    - heading: "Contact"
+      page: 2
+      paragraphs:
+        - "Taz · Non-Profit Technical Support (NPTS) · info@npts.tech · +1 512-763-0741 · npts.tech"

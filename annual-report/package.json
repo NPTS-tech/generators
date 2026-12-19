@@ -1,0 +1,16 @@
+{
+  "name": "@npts/annual-report",
+  "version": "1.0.0",
+  "description": "Generate the NPTS annual report PDF from structured YAML data.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/generate.mjs",
+    "sample": "node src/generate.mjs data/2025.example.yml"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@fontsource/ibm-plex-sans": "5.3.1",
+    "@npts/pdf-kit": "workspace:*"
+  }
+}

@@ -1,0 +1,62 @@
+# NPTS fact sheet: For Nonprofits.
+#
+# Run from the repository root:
+#   pnpm --filter @npts/fact-sheet run build -- data/for-nonprofits.yml
+
+sheet:
+  title: "For Nonprofits"
+  summary:
+    - "If you can't say who owns your website, your domain, or your donor database, that is the problem we solve."
+    - "We build the software your daily work runs on, and we keep it running after it ships."
+    - "If you want one, we provide a technical lead who stays with your organization, starting at three hours a quarter."
+    - "Our prices follow your annual revenue. Under {{free_tier_limit}}, our services are free when a donor-funded seat is open."
+  sections:
+    - heading: "You're not alone"
+      blocks:
+        - p: "Most small nonprofits accumulate technology rather than choose it. A website someone's nephew built. A donor database nobody fully understands. A domain registered to a staff member who left years ago. Everything works until the day one thing doesn't, and no one knows where the account lives."
+        - p: "Non-Profit Technical Support (NPTS) is a nonprofit too. A for-profit provider has to maintain a margin, even on a nonprofit discount. We price to cover our costs, so that organizations like yours spend less on technology and more on the people you serve."
+    - heading: "What we can do for you"
+      blocks:
+        - bullets:
+            - "**Custom software.** Tools for the work you do every day: inventory, intake, data entry, and the spreadsheets that were never meant to hold an organization together. There are two ways to get it built. A university student team can build it at no cost to you. Teams work in semester cycles, and a finished product often takes more than one. Or our own interns can build it at a rate set by your revenue. Either way, we host and maintain it afterwards."
+            - "**Technical leadership.** An optional fractional CTO who stays with your organization and takes part in its technology decisions. You get an inventory of your systems, accounts, and vendors, and a plain-language plan for what to improve next. The same person helps you write technology RFPs, advises on technology grants, and works with your vendors."
+            - "**Shared platforms.** Some needs are the same across many nonprofits. For those we run one platform that every organization shares, each with its own branding and data. The first is the Community Center Platform, for publishing and coordinating events and services."
+            - "**IT support, coming next.** Day-to-day handling of accounts, email, domains, and renewals. This is a program we are expanding into."
+    - heading: "Students build it. Engineers make sure it's right."
+      blocks:
+        - p: "When a nonprofit hears \"student developers,\" the reasonable fear is a semester project that stops when the semester does. We are built so that doesn't happen. Our interns work year-round, in paid and volunteer positions. Each one has an experienced mentor who approves every change before it reaches your systems. When someone moves on, they hand off to a named person before their access is removed."
+        - p: "This is student work under review, not a senior team, and that is what makes the price possible."
+    - heading: "What we have built"
+      blocks:
+        - bullets:
+            - "**Hope Restored Missions** in Plano serves people in poverty and homelessness. Its staff counted about {{hrm_garments}} donated garments by hand. A UTDesign EPICS student team built an inventory system for them, and we host and maintain it."
+            - "**Carson's Village** supports grieving families. Its staff build each family support page by hand. We are building a platform that lets families create their own."
+        - quote:
+            text: "\"Every university should have an EPICS program like UTD's to help local 501c3 orgs!\""
+            by: "Jim Alexander, Hope Restored Missions"
+    - heading: "What it costs"
+      blocks:
+        - bullets:
+            - "**Under {{free_tier_limit}} in annual revenue:** our services are free, paid for by donors. Free seats open as donors fund them, so there can be a wait. Technical leadership on the free tier is three hours a quarter."
+            - "**Above that:** development is billed hourly on a sliding scale by revenue, from {{dev_rate_band_1}} to {{dev_rate_band_5}} an hour, well under the {{market_dev_rate}} an hour that custom software usually costs. Technical leadership has its own rate table."
+            - "**Hosting:** {{hosting_price}} a year for a project we host ({{hosting_app_store_price}} if it requires app store deployment), {{hosting_price_monthly}} a month."
+            - "**Shared platform:** {{platform_price}} a year per organization, with hosting included. Optional Understanding Your Data workshops, two a year, are {{workshop_price}} per organization."
+    - heading: "What working with us looks like"
+      page: 2
+      blocks:
+        - steps:
+            - "**A conversation.** We talk through what isn't working and what you need technology to do. You name one contact who can make decisions."
+            - "**A plan.** We agree on what to do first."
+            - "**The right route for the work.** A build goes one of three ways."
+            - "**After launch.** We host and maintain what was built. We check in monthly while a project is in development and quarterly once it is in maintenance."
+        - table:
+            columns: ["Route", "Who builds it", "Cost", "Fits when"]
+            widths: [16, 30, 26, 28]
+            rows:
+              - ["Student team", "A team from a university program we work with, such as UTDesign EPICS, with our mentors", "None. A managed student team, where our mentor acts as your product owner, is optional and billed hourly", "The work can follow an academic calendar. Teams work in semester cycles, and a finished product often takes more than one"]
+              - ["NPTS interns", "Our own interns, under a mentor who approves every change", "Hourly, by your revenue", "The work cannot wait for a semester, or is too complex for a single team's schedule"]
+              - ["Shared platform", "Already built and run by us", "Annual subscription", "Your need matches one of our platforms"]
+    - heading: "Talk to us"
+      page: 2
+      blocks:
+        - p: "Write to [info@npts.tech](mailto:info@npts.tech)."

@@ -1,0 +1,14 @@
+{
+  "name": "@npts/pdf-kit",
+  "version": "1.0.0",
+  "description": "Shared Playwright PDF rendering, fonts, overflow checks and CLI for NPTS generators.",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.61.1",
+    "yaml": "2.9.1"
+  }
+}
